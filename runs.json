@@ -1,0 +1,27 @@
+[
+    {
+        "name": "baseline_v1",
+        "accuracy": 82.0,
+        "latency": 120
+    },
+    {
+        "name": "tuned_v2",
+        "accuracy": 88.0,
+        "latency": 95
+    },
+    {
+        "name": "fast_v3",
+        "accuracy": 88.0,
+        "latency": 60
+    },
+    {
+        "name": "heavy_v4",
+        "accuracy": 90.0,
+        "latency": 180
+    },
+    {
+        "name": "deploy_v5",
+        "accuracy": 86.0,
+        "latency": 90
+    }
+]
