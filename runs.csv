@@ -1,0 +1,6 @@
+name,accuracy,latency_ms
+baseline_v1,0.82,120
+tuned_v2,0.88,95
+fast_v3,0.81,70
+heavy_v4,0.9,150
+deploy_v5,0.86,90
