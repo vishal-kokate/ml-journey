@@ -3,7 +3,7 @@ def get_total_bill(orders):
     total_bill = 0
 
     for order in orders:
-        if order['delivered']==True:
+        if order['delivered']:
             total_bill += order["price"]
 
     return total_bill        
